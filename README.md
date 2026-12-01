@@ -1,41 +1,43 @@
 # print("Hello World, I'm Dhairya!")
 
-<samp>
-<h3>┌── [linebylinedhairya@python] ~ Active Workspace</h3>
-<h3>├── Current Focus : Mastering Python Core & Automation.</h3>
-<h3>├── Learning State  : Writing scripts line by line.</h3>
-<h3>└── Dev Philosophy  : Beautiful is better than ugly. (PEP 8)</h3>
-</samp>
+Python learner interested in scripting, automation, and understanding how things work behind the scenes.
+
+Currently learning one concept at a time and writing code along the way.
 
 ---
 
-### Python Toolbelt
+### About
 
-#### Core Language & Scripts
-`Python 3.x` • `Object-Oriented Programming (OOP)` • `Scripting`
+- Learning Python 3.x
+- Exploring scripting and automation
+- Interested in clean, readable code
+- Learning by experimenting and building things
 
-#### Tools & Development Environment
-`VS Code` • `IDLE / PyCharm` • `Git` • `GitHub` • `Terminal`
+### Languages & Tools
 
----
+**Language:** Python
 
-### Learning Roadmap & Milestones
-- [x] Master Python Variables, Loops, and Functions
-- [ ] Build automated file/task scripts
-- [ ] Explore Object-Oriented Programming (OOP)
-- [ ] Connect scripts to Data APIs 
+**Editor:** VS Code, IDLE, PyCharm
 
----
+**Other:** Git, GitHub, Terminal
 
-### Live GitHub Metrics
+### Learning Roadmap
 
-<p align="left">
-  <img src="https://vercel.app" alt="Dhairya's Stats" width="49%" />
-  <img src="https://herokuapp.com" alt="GitHub Streak" width="49%" />
-</p>
+- [x] Python variables, loops and functions
+- [ ] File and task automation
+- [ ] Object-Oriented Programming
+- [ ] Working with APIs
+- [ ] Building more projects
 
-<br />
+### GitHub
 
 <p align="center">
-  <img src="https://vercel.app" alt="Top Languages" width="60%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=linebylinedhairya&show_icons=true&theme=transparent&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=linebylinedhairya&layout=compact&theme=transparent&hide_border=true" height="150" />
+</p>
+
+---
+
+<p align="center">
+  <sub>Still figuring things out, one line at a time.</sub>
 </p>
